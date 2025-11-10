@@ -1,0 +1,10 @@
+12:49:39 **** Incremental Build of configuration Debug for project CLASSIFICATION_LIGHTSENSOR ****
+make -j22 all 
+arm-none-eabi-size  CLASSIFICATION_LIGHTSENSOR.elf 
+   text	   data	    bss	    dec	    hex	filename
+  51500	   1034	   5492	  58026	   e2aa	CLASSIFICATION_LIGHTSENSOR.elf
+Finished building: default.size.stdout
+ 
+
+12:49:39 Build Finished. 0 errors, 0 warnings. (took 274ms)
+

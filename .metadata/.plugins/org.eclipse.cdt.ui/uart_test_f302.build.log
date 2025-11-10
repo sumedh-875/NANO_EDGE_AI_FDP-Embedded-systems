@@ -1,0 +1,16 @@
+15:44:10 **** Incremental Build of configuration Debug for project uart_test_f302 ****
+make -j22 all 
+arm-none-eabi-gcc -o "uart_test_f302.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\STM FDP MIT FILES\uart_test_f302\STM32F302R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="uart_test_f302.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: uart_test_f302.elf
+ 
+arm-none-eabi-size  uart_test_f302.elf 
+arm-none-eabi-objdump -h -S uart_test_f302.elf  > "uart_test_f302.list"
+   text	   data	    bss	    dec	    hex	filename
+  10568	     12	   1708	  12288	   3000	uart_test_f302.elf
+Finished building: default.size.stdout
+ 
+Finished building: uart_test_f302.list
+ 
+
+15:44:11 Build Finished. 0 errors, 0 warnings. (took 918ms)
+

@@ -1,0 +1,10 @@
+11:35:46 **** Incremental Build of configuration Debug for project inrerfacing_motion_sensor ****
+make -j22 all 
+arm-none-eabi-size  inrerfacing_motion_sensor.elf 
+   text	   data	    bss	    dec	    hex	filename
+  29628	    468	   2148	  32244	   7df4	inrerfacing_motion_sensor.elf
+Finished building: default.size.stdout
+ 
+
+11:35:46 Build Finished. 0 errors, 0 warnings. (took 150ms)
+

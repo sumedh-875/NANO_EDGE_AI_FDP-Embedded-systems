@@ -1,0 +1,10 @@
+14:37:39 **** Incremental Build of configuration Debug for project audiodata_logger ****
+make -j22 all 
+arm-none-eabi-size  audiodata_logger.elf 
+   text	   data	    bss	    dec	    hex	filename
+  26148	    468	   3076	  29692	   73fc	audiodata_logger.elf
+Finished building: default.size.stdout
+ 
+
+14:37:39 Build Finished. 0 errors, 0 warnings. (took 202ms)
+

@@ -1,0 +1,10 @@
+11:49:31 **** Incremental Build of configuration Debug for project Aerodynamics_motion ****
+make -j22 all 
+arm-none-eabi-size  Aerodynamics_motion.elf 
+   text	   data	    bss	    dec	    hex	filename
+  41684	   3120	   5024	  49828	   c2a4	Aerodynamics_motion.elf
+Finished building: default.size.stdout
+ 
+
+11:49:31 Build Finished. 0 errors, 0 warnings. (took 197ms)
+

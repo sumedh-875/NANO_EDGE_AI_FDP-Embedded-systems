@@ -1,0 +1,10 @@
+15:26:15 **** Incremental Build of configuration Debug for project Audio_classification ****
+make -j22 all 
+arm-none-eabi-size  Audio_classification.elf 
+   text	   data	    bss	    dec	    hex	filename
+  32208	    484	   5364	  38056	   94a8	Audio_classification.elf
+Finished building: default.size.stdout
+ 
+
+15:26:15 Build Finished. 0 errors, 0 warnings. (took 260ms)
+

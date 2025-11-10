@@ -1,0 +1,10 @@
+14:45:50 **** Incremental Build of configuration Debug for project MOTIONINTERFACE_PYTHON ****
+make -j22 all 
+arm-none-eabi-size  MOTIONINTERFACE_PYTHON.elf 
+   text	   data	    bss	    dec	    hex	filename
+  30272	    468	   2156	  32896	   8080	MOTIONINTERFACE_PYTHON.elf
+Finished building: default.size.stdout
+ 
+
+14:45:50 Build Finished. 0 errors, 0 warnings. (took 300ms)
+

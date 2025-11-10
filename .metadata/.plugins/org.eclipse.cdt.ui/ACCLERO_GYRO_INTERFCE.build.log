@@ -1,0 +1,35 @@
+13:36:54 **** Incremental Build of configuration Debug for project ACCLERO_GYRO_INTERFCE ****
+make -j22 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L432xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:111:29: warning: passing argument 1 of 'MPU6050_Read_Gyro' from incompatible pointer type [-Wincompatible-pointer-types]
+  111 |           MPU6050_Read_Gyro(gyro_data);
+      |                             ^~~~~~~~~
+      |                             |
+      |                             float *
+In file included from ../Core/Src/main.c:24:
+../Core/Inc/mpu.h:52:33: note: expected 'int16_t *' {aka 'short int *'} but argument is of type 'float *'
+   52 | void MPU6050_Read_Gyro(int16_t* gyro_data)
+      |                        ~~~~~~~~~^~~~~~~~~
+../Core/Src/main.c:115:29: warning: passing argument 1 of 'MPU6050_Read_Gyro' from incompatible pointer type [-Wincompatible-pointer-types]
+  115 |           MPU6050_Read_Gyro(gyro_data);
+      |                             ^~~~~~~~~
+      |                             |
+      |                             float *
+../Core/Inc/mpu.h:52:33: note: expected 'int16_t *' {aka 'short int *'} but argument is of type 'float *'
+   52 | void MPU6050_Read_Gyro(int16_t* gyro_data)
+      |                        ~~~~~~~~~^~~~~~~~~
+arm-none-eabi-gcc -o "ACCLERO_GYRO_INTERFCE.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\STM FDP MIT FILES\ACCLERO_GYRO_INTERFCE\STM32L432KCUX_FLASH.ld" --specs=nosys.specs -Wl,-Map="ACCLERO_GYRO_INTERFCE.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: ACCLERO_GYRO_INTERFCE.elf
+ 
+arm-none-eabi-size  ACCLERO_GYRO_INTERFCE.elf 
+arm-none-eabi-objdump -h -S ACCLERO_GYRO_INTERFCE.elf  > "ACCLERO_GYRO_INTERFCE.list"
+   text	   data	    bss	    dec	    hex	filename
+  29800	    468	   2140	  32408	   7e98	ACCLERO_GYRO_INTERFCE.elf
+Finished building: default.size.stdout
+ 
+Finished building: ACCLERO_GYRO_INTERFCE.list
+ 
+
+13:36:57 Build Finished. 0 errors, 2 warnings. (took 2s.986ms)
+

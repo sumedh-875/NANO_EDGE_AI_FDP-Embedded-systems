@@ -1,0 +1,11 @@
+../Core/Inc/mpu.h:22:6:MPU6050_Init	1
+../Core/Inc/mpu.h:31:6:MPU6050_Read_Accel	1
+../Core/Inc/mpu.h:52:6:MPU6050_Read_Gyro	1
+../Core/Src/main.c:71:5:main	1
+../Core/Src/main.c:117:6:SystemClock_Config	4
+../Core/Src/main.c:176:13:MX_I2C1_Init	4
+../Core/Src/main.c:221:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:254:13:MX_GPIO_Init	1
+../Core/Src/main.c:279:6:mpu_log	2
+../Core/Src/main.c:296:5:__io_putchar	1
+../Core/Src/main.c:306:6:Error_Handler	1
